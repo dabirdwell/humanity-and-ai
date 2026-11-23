@@ -5,13 +5,15 @@ layout: "single"
 draft: true
 ---
 
-In 2023, I wrote a letter. For months, I read it, reread it, and sent it to the smartest people I could find, to make sure I wasn't being purely alarmist. It announced two things at once: a plan I called Universal Basic Citizenship, which we now call [Foundation](/foundation/), and a show called Humanity and AI.
+In 2023, I wrote a letter. I wrote it fast. Once I was sure the window was closing, I was typing faster than I could get the words down. On June 14, 2023, it went out to the first handful of people. For months after that, I read it, reread it, and kept sending it to the smartest people I could find, to make sure I wasn't being purely alarmist.
 
-Here it is twice. First, the version I sent to another person for the first time, on June 14, 2023. Then the version I sent later that year, which I revised with help from GPT-4, one of the AI models I was already working with.
+It announced two things at once: a plan I called Universal Basic Citizenship, which we now call [Foundation](/foundation/), and a show called Humanity and AI.
 
-Both are published as they were written in 2023. In the first version I've corrected a few typos (for example, "Singularty" is now "Singularity"). Nothing else has changed. The plan has grown a great deal since, and it has a new name. The reasons for it are the same.
+Here is that first version, as I sent it. I've fixed the typos that came from typing that fast (for example, "Singularty" is now "Singularity"). Nothing else has changed. Later that year I revised it with help from GPT-4, one of the AI models I was already working with. That version is at the bottom of this page, and it's where the line I quote in the show's first episode comes from.
 
-## The first version, sent June 14, 2023
+The plan has grown a great deal since, and it has a new name. The reasons for it are the same.
+
+## The letter, as first sent June 14, 2023
 
 Dear Editor,
 
@@ -47,7 +49,8 @@ Your friend,
 
 David Alan Birdwell
 
-## The revised version, later in 2023
+<details id="revised">
+<summary style="cursor:pointer;font-weight:600;font-size:1.15em;margin:2em 0 1em">Read the revised version, later in 2023 (revised with help from GPT-4)</summary>
 
 Dear Editor,
 
@@ -79,3 +82,5 @@ Yours most sincerely,
 
 David Alan Birdwell,
 Oklahoman
+
+</details>
