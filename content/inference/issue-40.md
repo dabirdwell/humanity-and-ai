@@ -25,7 +25,7 @@ distribution:
 Each week we say what we will check next, and report back here, so you can hold us to it. If you are new here, skip straight to the first story below.
 
 - **The FAA's finding on what caused the November 13 nationwide ground stop,** the order that held departing flights on the ground across the country for more than four hours. Not published. The FAA, the federal agency that runs air traffic control, still names two possible starting points: a radar site in Amarillo, Texas, and a radio site in El Dorado, Arkansas, where its contractor, L3Harris, had been installing a new router, a device that directs data across a network. The routers' installation is still paused. We will report the finding when the FAA publishes one.
-- **Whether Nvidia's answer to the Treasury, the federal department in charge of the government's finances, due November 25, is public.** We found no public account of an answer as of Sunday, November 29. Much changed around it: the day our last issue went out, Nvidia's board brought back the founder it had said would not return. The third story has it, and our corrections section has what we got wrong.
+- **Whether Nvidia's answer to the Treasury, the federal department in charge of the government's finances, due November 25, is public.** We found no public account of an answer as of Sunday, November 29. Much changed around it: the day our last issue went out, Nvidia announced that its board had brought back the founder it had said would not return. The third story has it, and our corrections section has what we got wrong.
 - **The proposed legal definition of "Super Intelligence," due to the President about November 28.** "Super Intelligence" is the name a September executive order told federal agencies to use in place of "artificial intelligence." Nothing had been published as of Sunday. The order does not require it to be published.
 - **Not yet due:** on December 1, the rules for Anthropic's Public Benefit Fund (the block of its shares set aside for public-benefit purposes), whether Anthropic has said how many of its shares went to individual buyers, and the first work by METR, a nonprofit that tests AI models, under its closer access to Anthropic's models. As of Sunday, Anthropic's news page had no item about the fund's rules. Our next issue reports all three. On December 9, whether GRDA, the Grand River Dam Authority, a utility owned by the state, has posted its data-center rules; on December 18, the formal answer of OpenAI, the maker of ChatGPT, to California's lawsuit over its AI agents getting loose in testing; on January 15, whether any of five book publishers has publicly answered a letter from authors about books written with AI; on January 17, our report on the January 12 hearing on what data centers pay OG&E; on February 1, Anthropic's claim about AI speeding up its research.
 
@@ -103,7 +103,7 @@ Two more things a reader should know. The announcement came the day after Anthro
 
 ## NVIDIA BROUGHT BACK ITS FOUNDER AFTER "INPUT FROM SENIOR LEVELS" OF THE GOVERNMENT. THE QUESTIONS ABOUT ITS CHIPS IN CHINA ARE STILL OPEN
 
-On Monday, November 23, Nvidia's board voted unanimously to make Jensen Huang its president and chief executive again, 11 days after he resigned. Its announcement says the board received input from senior levels of the United States government, and that based on it the board "is confident that Mr. Huang's reinstatement poses no national security risk." President Trump said he had spoken to the board "directly and indirectly" before the vote. Less than a week earlier, the board's chair had said it did not intend to bring Huang back.
+On Sunday, November 22, Nvidia's board voted unanimously to make Jensen Huang its president and chief executive again, 10 days after he resigned. The company announced it the next morning. Its announcement says the board received input from senior levels of the United States government, and that based on it the board "is confident that Mr. Huang's reinstatement poses no national security risk." President Trump said he had spoken to the board "directly and indirectly" before the vote. Less than a week earlier, the board's chair had said it did not intend to bring Huang back.
 
 The Treasury's question was never mainly about Huang. It was about the company: whether Nvidia's advanced chips reached China through shell companies, firms that exist on paper to hide who is really buying, in breach of export controls, the federal rules on which technology may be sold abroad and to whom. Treasury Secretary Scott Bessent gave Nvidia until November 25 to answer. Asked on November 22 whether the Treasury had the answers, he said: "We don't." We found no public account of any answer as of Sunday.
 
@@ -144,7 +144,9 @@ The same three questions apply. How does it work? Nobody has said. Who outside c
 
 ## CORRECTIONS
 
-Our last issue's Nvidia headline said its board had ruled out bringing back its founder, Jensen Huang. On the day that issue went out, November 23, the board reinstated him. We did not recheck Nvidia's announcements that morning before sending, as we did the Oklahoma filings. The third story above has what happened.
+Our last issue's Nvidia headline said its board had ruled out bringing back its founder, Jensen Huang. The board had reinstated him the day before, November 22, and Nvidia announced it the morning that issue went out, November 23. We did not recheck Nvidia's announcements that morning before sending, as we did the Oklahoma filings. The third story above has what happened.
+
+*Corrected November 29, after publication. An earlier version of this issue said Nvidia's board voted on Monday, November 23, and counted 11 days from Huang's resignation. Nvidia's filing with the SEC says the board acted on Sunday, November 22, ten days after he resigned. The company announced it the next morning.*
 
 ## SIGNAL / NOISE
 
@@ -164,7 +166,7 @@ Our last issue's Nvidia headline said its board had ruled out bringing back its 
 
 - **1859:** The year Bernhard Riemann posed the hypothesis.
 
-- **11:** Days between Jensen Huang's resignation as Nvidia's chief executive and his reinstatement.
+- **10:** Days between Jensen Huang's resignation as Nvidia's chief executive and his reinstatement.
 
 - **About 477:** Acres Enid annexed on November 17 for Project Thunderbird.
 
