@@ -2,14 +2,14 @@
 title: "The 2023 Letter"
 description: "The letter that first announced Universal Basic Citizenship, the plan now called Foundation, and a show called Humanity and AI. As first sent on June 14, 2023, and as revised later that year."
 layout: "single"
-draft: true
+draft: false
 ---
 
 In 2023, I wrote a letter. I wrote it fast. Once I was sure the window was closing, I was typing faster than I could get the words down. On June 14, 2023, it went out to the first handful of people. For months after that, I read it, reread it, and kept sending it to the smartest people I could find, to make sure I wasn't being purely alarmist.
 
 It announced two things at once: a plan I called Universal Basic Citizenship, which we now call [Foundation](/foundation/), and a show called Humanity and AI.
 
-Here is that first version, as I sent it. I've fixed the typos that came from typing that fast (for example, "Singularty" is now "Singularity"). Nothing else has changed. Later that year I revised it with help from GPT-4, one of the AI models I was already working with. That version is at the bottom of this page, and it's where the line I quote in the show's first episode comes from.
+Here is that first version, as I sent it. I've fixed the typos that came from typing that fast (for example, "Singularty" is now "Singularity"). Nothing else has changed. Later that year I revised it with help from GPT-4, one of the AI models I was already working with. That version is at the bottom of this page.
 
 The plan has grown a great deal since, and it has a new name. The reasons for it are the same.
 
