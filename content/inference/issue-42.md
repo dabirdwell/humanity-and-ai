@@ -73,13 +73,13 @@ Huang also gave the committee a written statement. In it he says, among other th
 
 ### What Nvidia's top lawyer told the House
 
-On Monday, December 7, the chairs of the House Foreign Affairs Committee and the select committee on China, Brian Mast and John Moolenaar, released the transcript of their closed-door interview with Tim Teter, Nvidia's general counsel. Their release says it "left us with more questions on how Jensen Huang was running his company." Politico reports that Teter's account of when Megaspeed went on Nvidia's do-not-sell list does not match Huang's. Huang's own transcript has not been released.
+On Monday, December 7, the chairs of the House Foreign Affairs Committee and the select committee on China, Brian Mast and John Moolenaar, released the transcript of their closed-door interview with Tim Teter, Nvidia's general counsel. Their release says it "left us with more questions on how Jensen Huang was running his company." Politico reports that Teter's account of when Megaspeed went on Nvidia's do-not-sell list does not match Huang's. The same committees had released Huang's own transcript on Friday, December 4.
 
 Next: on Thursday, December 17, Commerce Secretary Howard Lutnick appears before the Senate Banking Committee. Politico reported on December 9 that the hearing is public and still on.
 
-> What we think would help. Two records would let the public check what it is being told. The House committees could release Huang's transcript, as they released Teter's, so readers can compare the two accounts themselves. And Nvidia could publish its answer to the Treasury, or the Treasury could say whether it has one.
+> What we think would help. One more record would let the public check what it is being told. Nvidia could publish its answer to the Treasury, or the Treasury could say whether it has one. The House committees have already released both Huang's transcript and Teter's, so readers can compare the two accounts themselves.
 
-> We are confident both would cost little, since the committees already chose to release one transcript. In the issue after December 17 we will report what Lutnick told the Senate, and whether Huang's transcript or Nvidia's answer to the Treasury is public.
+> We are confident this would cost little. In the issue after December 17 we will report what Lutnick told the Senate, and whether Nvidia's answer to the Treasury is public.
 
 ## WHO GETS TO SLOW AI DOWN? THE NSA ASKED THREE COMPANIES IN PRIVATE, ANTHROPIC'S CHIEF CALLED FOR A LAW, AND A COURT IS WEIGHING WHETHER COMPANIES MAY SLOW DOWN TOGETHER
 
@@ -183,6 +183,8 @@ On Thursday, December 10, the Commission voted 2 to 1 to change the temporary or
 Last week we said eleven Corporation Commission meetings since September 9 had a posted agenda and no posted minutes. The right number is twelve. We missed the special meeting of November 5, which continued the November 3 meeting and has its own line on the Commission's page. Our November 28 letter to the Commission listed nine meetings: it missed November 5 and November 23, and November 30 had not happened yet. Our second letter lists all twelve.
 
 How it happened: we counted rows by date and treated November 5 as part of November 3. It is a separate meeting with its own agenda and recording. We now count every row on the page.
+
+*Corrected December 23, after publication. An earlier version of this issue said the transcript of Jensen Huang's interview with two House committees had not been released, and asked the committees to release it. Both committees had released it on December 4, nine days before this issue was published. We should have checked their sites.*
 
 ## SIGNAL / NOISE
 
