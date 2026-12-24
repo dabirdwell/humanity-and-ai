@@ -11,9 +11,9 @@ related:
   - "/foundation/social-contract"
   - "/visualizations/ubc-circos"
   - "/visualizations/ubc-visual-stats"
-hero_stat: "The US poverty gap is $288 billion: the cost to lift every American above the poverty line. We spend $481 billion on welfare programs. Poverty hasn't moved in 50 years. 150 cities have now launched guaranteed income pilots. The evidence is in. The architecture is wrong."
+hero_stat: "The US poverty gap is $288 billion: the cost to lift every American above the poverty line. We spend $481 billion on welfare programs. And in 2025, 34.5 million Americans were still below that line. The evidence is in. The architecture is wrong."
 hero_stat_bridge: "We already spend more than enough to end poverty. The problem isn't the budget. It's the system. And the system was designed to manage poverty, not end it."
-hero_stat_source: "Census Bureau poverty statistics 2024; Federal Safety Net analysis; Guaranteed Income Dashboard 2025"
+hero_stat_source: "Census Bureau, Poverty in the United States: 2025; Federal Safety Net analysis"
 aliases:
   - "/foundation/universal-basic-income/"
   - "/ubc/universal-basic-income/"
@@ -38,7 +38,7 @@ The entire point of Foundation's [sixteen components](/foundation/) is that mone
 
 ## The Architecture of Failure
 
-Here are the numbers behind Sandra's pattern. The US poverty gap, the total dollar amount it would take to lift every American above the poverty line, is $288 billion. We currently spend $481 billion on 13 federal welfare programs, not including Medicaid. That's $192 billion *more* than the poverty gap. And the poverty rate has hovered between 10.5 and 15 percent for fifty years. Half a century. Half a trillion dollars a year. And the needle hasn't moved.
+Here are the numbers behind Sandra's pattern. The US poverty gap, the total dollar amount it would take to lift every American above the poverty line, is $288 billion. We currently spend $481 billion on 13 federal welfare programs, not including Medicaid. That's $192 billion *more* than the poverty gap. And the official poverty rate has hovered between about 10 and 15 percent for fifty years. In 2025 it reached 10.2 percent, the lowest on record, and that was still 34.5 million people. Half a century. Half a trillion dollars a year. And the needle has barely moved.
 
 That's not a funding problem. That's an architecture problem. We spend the money. We just route it through bureaucracies that consume a significant portion in administration, through means tests that create cliff effects, through surveillance systems that treat recipients as suspects. Sandra's six weeks of processing, her crashing portal, her weekly job search reports filed to prove she deserved help: that's not a bug. It's the system working exactly as designed. It was designed to manage poverty, not end it.
 

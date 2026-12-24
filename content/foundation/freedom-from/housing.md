@@ -5,9 +5,9 @@ number: "14"
 weight: 14
 status: "seed"
 tags: ["foundation", "housing", "infrastructure", "foundation", "policy"]
-hero_stat: "A minimum wage worker in Oklahoma would need to work 93 hours a week just to afford a one-bedroom apartment. That's not a housing market. That's a math problem with no solution."
+hero_stat: "A minimum wage worker in Oklahoma would need to work 97 hours a week just to afford a one-bedroom apartment. That's not a housing market. That's a math problem with no solution."
 hero_stat_bridge: "Housing is the platform everything else stands on. When half the workforce can't afford where they live, every other system breaks."
-hero_stat_source: "NLIHC Out of Reach 2025; HRSA; Oklahoma Policy Institute"
+hero_stat_source: "NLIHC Out of Reach 2026; HRSA; Oklahoma Policy Institute"
 aliases:
   - "/foundation/housing/"
   - "/ubc/housing/"
@@ -32,7 +32,7 @@ And it's not just buying. The national housing wage: what you'd need to earn per
 
 Seventy-four million workers in this country can't afford a one-bedroom apartment on what they earn. That's not a housing market. That's a math problem with no solution.
 
-In Oklahoma (not California, not New York) a minimum wage worker would need to put in 93 hours a week just to afford a one-bedroom apartment. Ninety-three hours. That's more than two full-time jobs, for a single room. Oklahoma's minimum wage is still $7.25: the federal floor, unchanged since 2009. Rents in the Oklahoma City metro have risen over 26 percent since 2019, with a 24 percent spike in a single year around 2021-2022 that was the fastest in the nation. The wage didn't move. The rent did. The math was always going to produce this outcome.
+In Oklahoma (not California, not New York) a minimum wage worker would need to put in 97 hours a week just to afford a one-bedroom apartment. Ninety-seven hours. That's more than two full-time jobs, for a single room. Oklahoma's minimum wage is still $7.25: the federal floor, unchanged since 2009. Rents in the Oklahoma City metro have risen over 26 percent since 2019, with a 24 percent spike in a single year around 2021-2022 that was the fastest in the nation. The wage didn't move. The rent did. The math was always going to produce this outcome.
 
 And the outcome is here. Oklahoma's homeless population has doubled since 2021. The 2025 count of people living on the streets and in shelters in Oklahoma City found 1,882 people experiencing homelessness. In Tulsa, nearly one in four people counted as homeless were employed at the time. They had jobs. They just couldn't afford a roof.
 

@@ -5,9 +5,9 @@ number: "03"
 weight: 3
 status: "seed"
 tags: ["foundation", "safe-spaces", "community", "foundation", "policy"]
-hero_stat: "On a single day, over 70,000 domestic violence victims sought help, and roughly 9,500 requests went unmet. LGBTQ+ youth are 120% more likely to experience homelessness. One in ten elders over 60 is abused, and only 1 in 24 cases is reported."
+hero_stat: "On a single day in September 2025, 84,146 domestic violence victims got help, and 13,018 requests went unmet. LGBTQ+ youth are 120% more likely to experience homelessness. One in ten elders over 60 is abused, and only 1 in 24 cases is reported."
 hero_stat_bridge: "Safe spaces aren't an abstract concept. They're the difference between a roof and the street, between a person who heals and a person who breaks. When safety is a privilege, everything else in this framework is theoretical."
-hero_stat_source: "NNEDV Census (National Network to End Domestic Violence); Chapin Hall/University of Chicago; NCOA; CDC NISVS"
+hero_stat_source: "National Network to End Domestic Violence, 20th annual one-day count, March 2026; Chapin Hall/University of Chicago; NCOA; CDC NISVS"
 aliases:
   - "/foundation/safe-spaces/"
   - "/ubc/safe-spaces/"
@@ -28,7 +28,7 @@ Foundation is built on a simple premise: there is a minimum set of conditions pe
 
 One in four women and one in nine men in America experience severe intimate partner violence. Not a harsh word, not a slammed door: severe physical violence, sexual violence, or stalking by a partner. Those are CDC numbers, and they're conservative, because this is the most underreported category of crime there is.
 
-On a single day, one representative day, the National Network to End Domestic Violence counted over 70,000 victims who sought help. Roughly 9,500 of those requests went unmet. Not because people didn't try. Because there wasn't room. No shelter bed, no transitional housing (the temporary apartments that help people get back on their feet after leaving a crisis), no legal advocate available. Over the course of a year, the unmet requests run into the hundreds of thousands.
+On a single day, September 10, 2025, the National Network to End Domestic Violence counted 84,146 victims who got help. Another 13,018 requests went unmet. Not because people didn't try. Because there wasn't room. No shelter bed, no transitional housing (the temporary apartments that help people get back on their feet after leaving a crisis), no legal advocate available. Over the course of a year, the unmet requests run into the hundreds of thousands.
 
 Oklahoma ranks consistently among the top five states in the nation for domestic violence homicide. That's not a statistic that fluctuates. It's a ranking that holds, year after year, because the systems that could change it are chronically underfunded. Approximately 1,600 to 1,800 Americans are killed by intimate partners every year: roughly half of all female homicide victims in this country die at the hands of someone who said they loved them.
 

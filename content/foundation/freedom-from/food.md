@@ -5,7 +5,7 @@ number: "05"
 weight: 5
 status: "seed"
 tags: ["foundation", "food", "sustainability", "foundation", "policy"]
-hero_stat: "18.3 million US households were food insecure in 2024: the highest rate in nearly a decade. And the government just killed the report that tracks it."
+hero_stat: "18.3 million US households were food insecure in 2024: the highest rate in nearly a decade. Then the government ended the report that counted them."
 hero_stat_bridge: "The wealthiest nation on earth has 47 million people who aren't sure where their next meal is coming from. Food security is citizenship infrastructure."
 hero_stat_source: "USDA Economic Research Service, 2024 (final report: series terminated)"
 aliases:
@@ -18,7 +18,7 @@ You know the math. Maybe not personally, but you've seen it. The parent in the c
 
 Hunger in America doesn't look like the pictures. It looks like arithmetic. This much in the account, this many days until payday, this many mouths. You learn which calories are cheapest. You learn that shame has a taste: it tastes like the off-brand box you buy so your kids don't go to school empty, and the fresh fruit you put back so the numbers work.
 
-Forty-seven million Americans run some version of that calculation. And the government just stopped counting them.
+Forty-seven million Americans run some version of that calculation. And the government has stopped counting them.
 
 In 2024, the USDA (the United States Department of Agriculture, the federal agency responsible for tracking America's food supply) published what turned out to be its final food insecurity report: 18.3 million households didn't know for certain where their next meal was coming from. That's the highest rate in nearly a decade. "Food insecure" is the government's term for it. What it means in plain English is that on any given day, you're not sure there's enough food in your house to feed your family through the week.
 

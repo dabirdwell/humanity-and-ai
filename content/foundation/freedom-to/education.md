@@ -10,9 +10,9 @@ related:
   - "/foundation/accessible-education"
   - "/foundation/skills-training"
   - "/visualizations/the-classroom"
-hero_stat: "The US spends $16,080 per student, 5th highest in the world, yet ranks 28th in math among developed nations."
+hero_stat: "The US spends $17,619 a year on each public school student, among the most of any wealthy nation. On the 2025 international math test, our fifteen-year-olds scored right at the average."
 hero_stat_bridge: "Throwing money at a broken system doesn't fix outcomes. Education infrastructure means rethinking how we learn, not just how much we spend."
-hero_stat_source: "OECD/PISA 2022"
+hero_stat_source: "Census Bureau, fiscal 2024; OECD, PISA 2025"
 aliases:
   - "/foundation/education/"
   - "/ubc/education/"
@@ -29,13 +29,13 @@ Foundation is built on a simple premise: there is a minimum set of conditions pe
 
 ## What This Looks Like Right Now
 
-Oklahoma ranks 50th in education spending. Last. Every year that policy holds, a generation of kids in this state is handed a worse starting deck than kids in every other state. This isn't a mystery or a tragedy of geography. It is the accumulated result of specific decisions made by specific people in specific rooms. And if you live here, you feel it every time you walk into a school with peeling paint and a computer lab running ten-year-old machines and a teacher paying for supplies out of her own pocket.
+Oklahoma spends $12,162 a year on each student. The country as a whole spends $17,619. Only three states spend less than we do. Every year that policy holds, a generation of kids in this state is handed a worse starting deck than kids in every other state. This isn't a mystery or a tragedy of geography. It is the accumulated result of specific decisions made by specific people in specific rooms. And if you live here, you feel it every time you walk into a school with peeling paint and a computer lab running ten-year-old machines and a teacher paying for supplies out of her own pocket.
 
 *Tyler is not one person. He is a pattern.* He's seven years old and his brain processes text differently from how most reading instruction is designed to teach it. His teacher sees it, she's good at her job, but she's managing 27 students with a single classroom aide. She flags Tyler for evaluation and waits six months for the school psychologist to have capacity. By then Tyler has decided he's bad at school. That belief, planted not by his brain but by a system that couldn't respond in time, will shape his choices for decades.
 
 And here's the thing: the tools to meet Tyler where he is exist *right now*. AI-powered reading tools (like Clarity, which lets a learner set the page to fit their eyes and tap any word for help) can do what no classroom of 27 allows a single teacher to do: individualize. Not replace the teacher. Give her what she needs to reach the kid she already sees. That's AI alongside educators, not instead of them: a tool that a human professional supervises and directs. The question isn't whether the technology works. It's whether it reaches every learner or only those who can afford it.
 
-Nationally, the US spends $16,080 per student, fifth highest in the world, and ranks 28th in math. The money is going somewhere. It's going into a structure designed for a different era, optimized for standardized outputs, not human development. And the cost of that misalignment keeps compounding:
+Nationally, the US spends $17,619 a year per student, among the most of any wealthy nation, and scores right at the average in math. The money is going somewhere. It's going into a structure designed for a different era, optimized for standardized outputs, not human development. And the cost of that misalignment keeps compounding:
 
 ## The Cost, Compounding
 
@@ -64,7 +64,7 @@ That counter isn't an abstraction. It's families choosing between groceries and 
 
 The education system we have was designed to produce factory workers. Standardized inputs, standardized outputs, standardized testing to verify the conditioning took. That model was already failing before AI showed up. Now it's absurd.
 
-Here's a number that should be in every school board presentation in the country. Andrej Karpathy, one of the engineers who helped build modern AI at OpenAI and Tesla, recently mapped every major US job category by how much AI is likely to change or replace the work involved. The average score across the entire economy: 5.3 out of 10. Software engineers, the career path guidance counselors across America have been steering kids toward for twenty years, scored 8 to 9. Roofers scored near zero.
+Here's a number that should be in every school board presentation in the country. Andrej Karpathy, one of the engineers who helped build modern AI at OpenAI and Tesla, had an AI model score every major US occupation by how much AI is likely to change the work. The average American job: 4.9 out of 10. Software engineers, the career path guidance counselors across America have been steering kids toward for twenty years, scored 8 to 9. Roofers scored near zero.
 
 Let that sit for a second. The jobs most exposed to AI aren't the ones we feared: factory floors, truck routes, warehouse lines. They're the desk jobs: the ones that require writing, analysis, coding, research. The ones we told an entire generation to go into debt for. The ones the current education system is *still* optimized to produce workers for.
 
@@ -100,7 +100,7 @@ We have a framework here, not a curriculum. And that's deliberate. Here are dire
 
 - **AI tutors as public infrastructure.** Adaptive learning tools (like math systems that adjust to how a student actually thinks) available to every student free, under human supervision, meeting each kid where they are on the day they need it. Not replacing teachers: giving them superpowers. What would your child's school look like if every teacher had an AI assistant that could help track 27 individual learning paths at once?
 
-- **Lifelong learning accounts.** Every citizen gets a learning budget they can use at any age, at any accredited institution or program, for any subject. No expiration date. No income requirements. You don't have to prove you're poor enough to deserve it. If Karpathy's right that the average job is already at 5.3 out of 10 AI exposure, this isn't a luxury. It's survival infrastructure for an economy that won't stop changing.
+- **Lifelong learning accounts.** Every citizen gets a learning budget they can use at any age, at any accredited institution or program, for any subject. No expiration date. No income requirements. You don't have to prove you're poor enough to deserve it. If those scores are right, and the average job is already at 4.9 out of 10 for exposure to AI, this isn't a luxury. It's survival infrastructure for an economy that won't stop changing.
 
 - **Curiosity-centered curriculum.** What if instead of teaching to a test, schools organized learning around questions students actually want to answer? Projects that cross subject lines, where a question about bridge engineering leads through physics, history, and economics in the same week. Assessed by what you create rather than what you memorize. The technology exists to track mastery without standardized tests. The question is whether we have the courage to stop measuring what's easy and start measuring what matters.
 

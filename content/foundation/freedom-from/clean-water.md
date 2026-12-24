@@ -5,9 +5,9 @@ number: "06"
 weight: 6
 status: "seed"
 tags: ["foundation", "water", "infrastructure", "foundation", "policy"]
-hero_stat: "The EPA says America needs $625 billion for water infrastructure over the next 20 years. The proposed 2026 federal budget cuts water funding by 89%."
+hero_stat: "The EPA says America needs $625 billion for water infrastructure over the next 20 years. The White House has now asked twice to cut the main federal water funds by 89 percent. Congress said no the first time."
 hero_stat_bridge: "Clean water isn't a developing-world problem. It's an American infrastructure problem, and we're defunding it while the pipes rot."
-hero_stat_source: "EPA 7th Drinking Water Infrastructure Needs Survey, 2023; ASCE 2025 Report Card; Trump FY2026 budget proposal"
+hero_stat_source: "EPA 7th Drinking Water Infrastructure Needs Survey, 2023; ASCE 2025 Report Card; White House budget requests for 2026 and 2027; Public Law 119-74"
 aliases:
   - "/foundation/clean-water/"
   - "/ubc/clean-water/"
@@ -28,7 +28,7 @@ You can't bootstrap your way out of poisoned water. You can't work harder. You c
 
 America's drinking water earned a C-minus on the 2025 report card from the American Society of Civil Engineers: the people whose job it is to grade our infrastructure. Wastewater got a D-plus. That grade hasn't improved since 2021, despite $55 billion allocated through the 2021 infrastructure law (the Infrastructure Investment and Jobs Act): the largest federal water investment in U.S. history. The EPA estimates the country needs $625 billion over the next 20 years just to maintain current systems. Not to build anything new. Not to address emerging contaminants. Just to keep what we have from falling apart.
 
-And here's what's happening to the money: the proposed federal budget for 2026 would slash the main programs that send water funding to states: the Clean Water and Drinking Water State Revolving Funds, essentially the federal government's primary way of helping states fix their pipes: from $2.76 billion to $305 million. That's an 89 percent cut, with the stated intent to eliminate the programs entirely. The infrastructure law's authorization expires in September 2026. And $2.3 billion has already been pulled back from infrastructure funding that was already allocated.
+And here's what's happening to the money. The main programs that send water funding to states are the Clean Water and Drinking Water State Revolving Funds, essentially the federal government's primary way of helping states fix their pipes. For 2026, the White House asked to cut them from $2.76 billion to $305 million. That's an 89 percent cut, with the stated intent to eliminate the programs entirely. Congress said no and kept the money where it was. For 2027, the White House asked for the same cut again. The extra water money in the 2021 infrastructure law was written to last only through September 2026. And $2.3 billion has already been pulled back from infrastructure funding that was already allocated.
 
 We're not maintaining the pipes. We're not replacing the pipes. We're defunding the programs that were supposed to do both.
 

@@ -5,9 +5,9 @@ number: "12"
 weight: 12
 status: "seed"
 tags: ["foundation", "skills", "education", "workforce", "foundation", "policy"]
-hero_stat: "Andrej Karpathy mapped every major US job category by AI exposure. The average score: 5.3 out of 10. Software engineers, the career we told a generation to pursue, scored 8 to 9. The US spends less than half what it did in the 1990s on job transition programs."
+hero_stat: "Andrej Karpathy, one of the people who helped build modern AI, had an AI score every major US occupation for how exposed it is to AI. The average American job: 4.9 out of 10. Software developers, the career we told a generation to pursue, scored 8 to 9. As a share of the economy, the US spends less than half what it did in the 1990s on job transition programs."
 hero_stat_bridge: "Half the economy is significantly exposed to AI transformation, and the retraining infrastructure was built for a world that moved thirty years ago. This isn't a skills gap. It's a systems failure."
-hero_stat_source: "Karpathy AI Job Exposure Analysis, 2024; McKinsey Global Institute; World Economic Forum Future of Jobs, 2025; DOL"
+hero_stat_source: "Andrej Karpathy, US Job Market Visualizer, March 2026; McKinsey Global Institute; World Economic Forum Future of Jobs, 2025; DOL"
 aliases:
   - "/foundation/skills-training/"
   - "/ubc/skills-training/"
@@ -28,7 +28,7 @@ Foundation is built on a simple premise: there is a minimum set of conditions pe
 
 ## The Numbers That Should Be on Every School Board's Wall
 
-Andrej Karpathy, one of the people who helped build modern AI, recently mapped every major US job category by its exposure to AI transformation. The average score across the entire economy: 5.3 out of 10. That means the typical American job is already more than halfway exposed to significant AI disruption.
+Andrej Karpathy, one of the people who helped build modern AI, had an AI model score every major US occupation by how exposed it is to AI. Count each occupation by how many people work in it, and the average American job scores 4.9 out of 10. He is careful to say that exposure is not the same thing as losing the job. What it means is that the typical American job sits right in the middle of the change.
 
 But the distribution is what should alarm you. Software engineers, the career path that guidance counselors across America have been steering kids toward for twenty years, scored 8 to 9. Accountants, paralegals, radiologists, claims adjusters like Dennis: all in the high-exposure range. The jobs most vulnerable to AI transformation aren't the ones we feared: factory floors, truck routes, warehouse lines. They're the desk jobs: the ones that require writing, analysis, coding, research. The ones we told an entire generation to go into debt for. The ones our current [education](/foundation/education/) system is *still* optimized to produce workers for.
 
@@ -66,7 +66,7 @@ Foundation's approach to skills training starts with a principle: continuous ada
 
 That means:
 
-Lifelong learning accounts: every citizen gets resources they can use at any age, at any accredited program, for any skill. No expiration. No income requirements. You don't have to prove you're poor enough to qualify. If Karpathy's right that the average job is at 5.3 out of 10 AI exposure, this isn't a perk. It's survival infrastructure for an economy that will never stop reshaping itself.
+Lifelong learning accounts: every citizen gets resources they can use at any age, at any accredited program, for any skill. No expiration. No income requirements. You don't have to prove you're poor enough to qualify. If those scores are right, and the average job sits at 4.9 out of 10 for exposure to AI, this isn't a perk. It's survival infrastructure for an economy that will never stop reshaping itself.
 
 AI-paired skill development: instead of discarding what Dennis knows and starting over, pair experienced workers with AI tools that support and amplify their existing judgment and domain knowledge. Dennis's 24 years of context aren't obsolete. They're the foundation that AI tools extend. The claims adjusting might be automated, but the ability to read a situation, assess risk, and make nuanced decisions has applications across dozens of fields, if the system is designed to translate rather than discard. The human decides. The AI assists. That's the right relationship.
 

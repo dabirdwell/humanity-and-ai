@@ -5,9 +5,9 @@ number: "09"
 weight: 9
 status: "seed"
 tags: ["foundation", "mental-health", "healthcare", "foundation", "policy"]
-hero_stat: "170 million Americans live in areas with a shortage of mental health professionals. The average person waits 11 years between their first symptoms and their first treatment."
+hero_stat: "137 million Americans live in areas with a shortage of mental health professionals. The average person waits 11 years between their first symptoms and their first treatment."
 hero_stat_bridge: "You can't bootstrap your way out of a mental health crisis when there's literally no one to call. And the AI transition will make the demand worse before anything gets better."
-hero_stat_source: "HRSA Health Professional Shortage Areas, 2025; NAMI/Wang et al.; SAMHSA NSDUH 2023"
+hero_stat_source: "HRSA Health Professional Shortage Areas, December 2025; NAMI/Wang et al.; SAMHSA NSDUH 2023"
 aliases:
   - "/foundation/mental-health/"
   - "/ubc/mental-health/"
@@ -30,7 +30,7 @@ Foundation is built on a simple premise: there is a minimum set of conditions pe
 
 ## The Numbers Are Not Abstract
 
-One hundred and seventy million Americans live in areas formally designated as mental health professional shortage areas. Not areas with long waits: areas where the federal government has certified there simply aren't enough providers. Sixty percent of U.S. counties don't have a single practicing psychiatrist. Not one.
+About 137 million Americans live in areas formally designated as mental health professional shortage areas. Not areas with long waits: areas where the federal government has certified there simply aren't enough providers. Sixty percent of U.S. counties don't have a single practicing psychiatrist. Not one.
 
 Fifty-nine million adults, nearly one in four, experienced mental illness in the past year. About 15 million of them had serious mental illness. And the average time between when a person first develops symptoms and when they first receive treatment is *eleven years*.
 
@@ -64,7 +64,7 @@ AI can help. It can assist therapists with sorting who needs help first and most
 
 ## What This Does to a Person
 
-Here's what connects Marcus waiting months for a VA appointment, the teenager whose ER visit was a cry the system couldn't hear, and the 170 million people living in a professional shortage area.
+Here's what connects Marcus waiting months for a VA appointment, the teenager whose ER visit was a cry the system couldn't hear, and the 137 million people living in a professional shortage area.
 
 When you live with untreated mental illness, when your nervous system is stuck in a state your conscious mind can't override, it affects everything. Not just your mood. *Everything.* Whether you can hold a job. Whether you can be present for your kids. Whether you can maintain a relationship, manage your finances, make it through a Tuesday. Mental illness doesn't just occupy one corner of your life. It sits on top of everything else.
 

@@ -5,9 +5,9 @@ number: "01"
 weight: 1
 status: "seed"
 tags: ["foundation", "safety", "community", "foundation", "policy"]
-hero_stat: "Oklahoma locks up more people per person than any state in the nation, and any country on earth. Meanwhile, 24 people per minute experience intimate partner violence, and community violence intervention programs cost a fraction of policing. We chose the expensive failure."
-hero_stat_bridge: "Safety built on cages doesn't produce safety. It produces a population organized around punishment instead of prevention, and the incarceration capital of the world to prove it."
-hero_stat_source: "Prison Policy Initiative, 2025; CDC NISVS; Cure Violence Global meta-analysis; Oklahoma DOC"
+hero_stat: "Oklahoma locks up 905 of every 100,000 people. Three states lock up more, and only one country on earth does. Meanwhile, 24 people per minute experience intimate partner violence, and community violence intervention programs cost a fraction of policing. We chose the expensive failure."
+hero_stat_bridge: "Safety built on cages doesn't produce safety. It produces a population organized around punishment instead of prevention, and one of the highest incarceration rates on earth to prove it."
+hero_stat_source: "Prison Policy Initiative, States of Incarceration, June 2024; CDC NISVS; Cure Violence Global meta-analysis; Oklahoma DOC"
 aliases:
   - "/foundation/safety/"
   - "/ubc/safety/"
@@ -30,7 +30,7 @@ Foundation is built on a simple premise: there is a minimum set of conditions pe
 
 We built prisons. More than anyone else on earth.
 
-Oklahoma incarcerates more people per person than any other state, and any other country. Not compared to countries with similar crime rates. Per person, period. More than Mississippi. More than Louisiana. More than El Salvador. Oklahoma's incarceration rate is approximately 1,079 per 100,000 people. The national average is roughly 664. The state has been at or near the top of this ranking for over a decade, and the reforms that briefly bent the curve, like State Question 780 in 2016, a ballot measure that reclassified some drug and property offenses as misdemeanors instead of felonies: have been systematically undermined by later laws that restored mandatory minimum sentences and expanded prosecutors' power to charge harder.
+Oklahoma locks up about 905 of every 100,000 people. Only Louisiana, Mississippi, and Arkansas have a higher rate. Put every state on one list with every country in the world, and the only country ahead of Oklahoma is El Salvador. In 2018 Oklahoma led the whole nation. The state has been at or near the top of this ranking for over a decade, and the reforms that briefly bent the curve, like State Question 780 in 2016, a ballot measure that reclassified some drug and property offenses as misdemeanors instead of felonies: have been systematically undermined by later laws that restored mandatory minimum sentences and expanded prosecutors' power to charge harder.
 
 What has this produced? Not safety. Oklahoma's violent crime rate remains above the national average. Property crime remains above the national average. And here's the number that tells you the system isn't working: roughly three out of four people released from Oklahoma prisons are arrested again within five years. We're spending about $34,000 per year to lock each person up, and three-quarters of them come back. That's not a safety system. That's a revolving door with a $34,000 turnstile.
 
@@ -78,7 +78,7 @@ And it means being honest about what AI changes. AI introduces real threats: dee
 
 ## What We Need From You
 
-Those who say we need more police and more prisons have had fifty years and trillions of dollars to prove their case. The incarceration capital of the world is not the safest place in it. It's one of the most violent. The experiment ran. The results are in.
+Those who say we need more police and more prisons have had fifty years and trillions of dollars to prove their case. One of the most locked-up places on earth is not one of the safest. The experiment ran. The results are in.
 
 We have a framework. We don't have all the answers, and that's deliberate. Here are directions we think matter. Push back on them, extend them, or bring your own:
 

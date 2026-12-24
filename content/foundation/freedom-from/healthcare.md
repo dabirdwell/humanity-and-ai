@@ -5,9 +5,9 @@ number: "15"
 weight: 15
 status: "seed"
 tags: ["foundation", "healthcare", "foundation", "policy"]
-hero_stat: "66.5% of US bankruptcies are linked to medical expenses. No other wealthy nation bankrupts its citizens for getting sick."
+hero_stat: "In 2025, 26.7 million Americans had no health insurance, and medical bills pushed 7.7 million people into poverty. No other wealthy country leaves its people without guaranteed coverage."
 hero_stat_bridge: "Healthcare as a right isn't radical. It's what every peer nation already does. The question isn't whether we can afford it. It's whether we can afford not to."
-hero_stat_source: "American Journal of Public Health (Himmelstein et al.); Kaiser Family Foundation"
+hero_stat_source: "Census Bureau, health insurance and poverty reports for 2025 (September 2026); Commonwealth Fund"
 aliases:
   - "/foundation/healthcare/"
   - "/ubc/healthcare/"
@@ -26,7 +26,7 @@ Foundation is built on a simple premise: there is a minimum set of conditions pe
 
 The real problem isn't that healthcare is expensive. The real problem is that someone is making money every time you get sick.
 
-America spends more per person on healthcare than any other wealthy nation and gets worse outcomes. Life expectancy has been *declining*. Two out of three bankruptcies in this country are tied to medical bills, and the people filing them aren't people who made bad choices. They're people who got sick in a country that charges admission to stay alive.
+America spends more per person on healthcare than any other wealthy nation and gets worse outcomes. We live shorter lives than people in other wealthy countries. In one national survey, two out of three people who filed for bankruptcy said medical bills, or work missed because of illness, helped put them there. They aren't people who made bad choices. They're people who got sick in a country that charges admission to stay alive.
 
 And here's what doesn't get talked about enough: the healthcare debate in America has been stuck in the same loop for decades. The left says universal coverage. The right says free markets. And while we fight about that, while our attention is locked on each other, the actual threat goes unaddressed by either side. Not the cost of insurance. Not even the cost of drugs. The quiet, massive gathering of your medical data by corporations whose business model depends on your health information being valuable. Your privacy isn't something they're protecting. It's something that gets in the way of what they're selling.
 

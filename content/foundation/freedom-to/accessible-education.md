@@ -5,9 +5,9 @@ number: "10"
 weight: 10
 status: "seed"
 tags: ["foundation", "education", "training", "foundation", "policy"]
-hero_stat: "$1.78 trillion. That's how much Americans owe in student loans. 43 million borrowers. Average debt: $39,000."
+hero_stat: "$1.86 trillion. That's how much Americans owe in student loans. 42.6 million people carry federal student loans. Average balance: about $40,000."
 hero_stat_bridge: "When education creates a generation of debtors, it's not accessible. It's extractive."
-hero_stat_source: "Federal Reserve; Federal Student Aid, Q4 2025"
+hero_stat_source: "Federal Reserve, second quarter of 2026; Federal Student Aid, March 2026; Education Data Initiative, July 2026"
 aliases:
   - "/foundation/accessible-education/"
   - "/ubc/accessible-education/"
@@ -26,7 +26,7 @@ Foundation is built on a simple premise: there is a minimum set of conditions pe
 
 ## The $1.78 Trillion Trap
 
-Americans owe $1.78 trillion in student loan debt. That's 43 million borrowers with an average balance of $39,000. It is the second-largest category of consumer debt in the country, behind only mortgages, and unlike a mortgage, it doesn't come with a house.
+Americans owe $1.86 trillion in student loan debt. About 42.6 million people carry federal student loans, with an average balance of about $40,000. It is the second-largest category of consumer debt in the country, behind only mortgages, and unlike a mortgage, it doesn't come with a house.
 
 The debt isn't distributed evenly. Black borrowers owe an average of $25,000 more than white borrowers four years after graduation: a gap driven by the wealth disparities that made borrowing necessary in the first place. Women hold roughly two-thirds of all student debt. Borrowers over 60 are the fastest-growing segment: people still paying for educations they received decades ago, or co-signed loans for children and grandchildren.
 

@@ -5,7 +5,7 @@ number: "11"
 weight: 11
 status: "seed"
 tags: ["foundation", "transportation", "infrastructure", "foundation", "policy"]
-hero_stat: "45% of Americans have no access to public transit. 16 million adults can't afford a car. The average cost of car ownership hit $11,577 a year: nearly $1,000 a month. And the nation's transit infrastructure earns a D-minus."
+hero_stat: "45% of Americans have no access to public transit. 16 million adults can't afford a car. The average cost of car ownership hit $11,577 a year: nearly $1,000 a month. And the nation's transit infrastructure earns a D."
 hero_stat_bridge: "When half the country has no transit option and millions can't afford cars, transportation isn't convenience. It's the prerequisite for every other opportunity. And we've been grading it like it doesn't matter."
 hero_stat_source: "APTA 2025; NRDC 2025; AAA Your Driving Costs 2025; ASCE Infrastructure Report Card"
 aliases:
@@ -46,7 +46,7 @@ But only if the fleet is public. If Harold has to subscribe to RoboUber at $200 
 
 ## The Cost of Getting It Wrong
 
-The American Society of Civil Engineers gave the nation's transit infrastructure a D-minus. Not a C. Not a "needs improvement." A D-minus: the kind of grade that means the system is failing and the people who depend on it know it. We spend, on average, $166 per person on transit at the state level. The Infrastructure Investment and Jobs Act allocated roughly $18 billion a year for transit through 2026, 42 percent more than the previous period, but that's still catching up on decades of disinvestment, not building forward.
+The American Society of Civil Engineers gives the nation's transit infrastructure a D. Not a C. Not a "needs improvement." A D, up from a D-minus four years earlier and still tied for the lowest grade on the whole report card: the kind of grade that means the system is failing and the people who depend on it know it. We spend, on average, $166 per person on transit at the state level. The Infrastructure Investment and Jobs Act allocated roughly $18 billion a year for transit through 2026, 42 percent more than the previous period, but that's still catching up on decades of disinvestment, not building forward.
 
 And the cost of that disinvestment isn't abstract. It's Harold missing dialysis. It's Tasha turning down $18 an hour. It's the veteran in Tulsa who has a job but can't get to it reliably enough to keep it: the same veteran who shows up in the [housing](/foundation/housing/) statistics as "employed but homeless," as if that paradox doesn't have a transportation chapter. It's the student in rural McAlester who could take a college-level course at the community college while still in high school but can't get there, which connects to [education](/foundation/education/) and [accessible education](/foundation/accessible-education/) and the question of whether opportunity is real or rhetorical.
 

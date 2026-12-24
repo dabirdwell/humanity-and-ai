@@ -5,9 +5,9 @@ number: "08"
 weight: 8
 status: "seed"
 tags: ["foundation", "information", "ai", "digital-rights", "foundation", "policy"]
-hero_stat: "26 million Americans lack broadband. 50 million have limited or no access to local news. The Affordable Connectivity Program expired, and 5 million households have already cut internet service."
+hero_stat: "26 million Americans lack broadband. Nearly 47 million have limited or no access to local news. The Affordable Connectivity Program expired, and 5 million households have already cut internet service."
 hero_stat_bridge: "In 2026, internet access is oxygen for economic participation. We're not just failing to close the digital divide: we're defunding the bridge."
-hero_stat_source: "BroadbandNow audit, 2025; Northwestern Medill State of Local News, 2025; FCC"
+hero_stat_source: "BroadbandNow audit, 2025; Northwestern Medill State of Local News, 2026; FCC"
 aliases:
   - "/foundation/information-access/"
   - "/ubc/information-access/"
@@ -66,7 +66,7 @@ In Oklahoma, rural libraries depend on IMLS-funded programs for 98 percent disco
 
 ## What This Does to a Person
 
-Here's what connects Jaylen writing his essay in a parking lot, the 50 million Americans in news deserts, and the 5 million households that cut internet service when the subsidy expired.
+Here's what connects Jaylen writing his essay in a parking lot, the 47 million Americans with little or no local news, and the 5 million households that cut internet service when the subsidy expired.
 
 When you can't access information: when the connectivity isn't there, when the tools cost more than you have, when the local paper closed and nobody replaced it: you don't just miss out on convenience. You lose the ability to participate in your own life. You can't apply for the job because the application is online and your internet went out. You can't help your kid with the homework that requires a device you can't afford. You can't find out what your school board decided because nobody covers it anymore.
 
