@@ -9,7 +9,7 @@ description: "We finished the sixteen Foundation essays and told no one. A note 
 
 We finished the sixteen Foundation essays two weeks ago and didn't tell anyone.
 
-Healthcare. Education. Food security. Housing. Mental health. Environmental safety. Transportation. Digital access. Civic participation. Economic security. Legal protection. Information access. Cultural enrichment. Secure voting. Thought privacy. Energy access.
+Safety. Healthcare. Housing. Food. Clean water. Universal basic income. Education. Accessible education. Skills training. Information access. Transportation. Sustainable energy. Safe spaces. The social contract. Mental health. Thought privacy.
 
 Each essay: what the component means, why it matters, what it looks like when it works and when it doesn't. Written in plain language because policy locked behind jargon isn't public policy. It's private policy published on public servers.
 
