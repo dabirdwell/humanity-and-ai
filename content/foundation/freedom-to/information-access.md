@@ -5,9 +5,9 @@ number: "08"
 weight: 8
 status: "seed"
 tags: ["foundation", "information", "ai", "digital-rights", "foundation", "policy"]
-hero_stat: "26 million Americans lack broadband. Nearly 47 million have limited or no access to local news. The Affordable Connectivity Program expired, and 5 million households have already cut internet service."
+hero_stat: "An outside audit counted 26 million Americans without broadband. The government says 10.6 million. Nearly 47 million have limited or no access to local news. When the Affordable Connectivity Program expired, an estimated 5 million households cut their internet service."
 hero_stat_bridge: "In 2026, internet access is oxygen for economic participation. We're not just failing to close the digital divide: we're defunding the bridge."
-hero_stat_source: "BroadbandNow audit, 2025; Northwestern Medill State of Local News, 2026; FCC"
+hero_stat_source: "BroadbandNow audit, 2025; Federal Communications Commission, August 2026; Northwestern Medill State of Local News, 2026; Brattle Group, February 2025"
 aliases:
   - "/foundation/information-access/"
   - "/ubc/information-access/"
@@ -30,9 +30,9 @@ Foundation is built on a simple premise: there is a minimum set of conditions pe
 
 ## The Divide Is Getting Wider
 
-Twenty-six million Americans lack broadband internet access. That's the real number, a BroadbandNow audit found the FCC's maps, the Federal Communications Commission is the agency that's supposed to track who has internet and who doesn't: overcount access by 33 percent, inflating coverage by 6.4 million people. The maps that guide billions in funding don't match the ground.
+How many Americans can't get broadband? It depends on who is counting. An outside audit by BroadbandNow, finished in 2025, checked more than 109,000 addresses and put the number at 26 million. The Federal Communications Commission, the agency that's supposed to track who has internet and who doesn't, said 19.6 million at the time. In August 2026 it said 10.6 million. The maps that guide billions in funding don't match the ground.
 
-And "access" doesn't mean "connected." One-third of Americans who have broadband available don't subscribe, because they can't afford it. The Affordable Connectivity Program, which provided $30 a month to help low-income households stay online, expired in June 2024 when its $14.2 billion in funding ran out. Congress has not renewed it. Five million households have already cut internet service since the program ended. Millions more have reduced spending on food, medical care, and other essentials to stay connected, because in 2026, being offline means being locked out of work, school, healthcare, and government services.
+And "access" doesn't mean "connected." One-third of Americans who have broadband available don't subscribe, because they can't afford it. The Affordable Connectivity Program, which provided $30 a month to help low-income households stay online, expired in June 2024 when its $14.2 billion in funding ran out. Congress has not renewed it. By one estimate, five million households have already cut internet service since the program ended. Millions more have reduced spending on food, medical care, and other essentials to stay connected, because in 2026, being offline means being locked out of work, school, healthcare, and government services.
 
 The replacement? The Lifeline program: $9.25 a month. In a country where the cheapest broadband plans start at $10 and meaningful service costs $50 or more, that's not a bridge. That's a gesture.
 
@@ -46,7 +46,7 @@ So that's the connectivity crisis: the pipes. Now look at what's flowing through
 
 Things are already beginning to get confusing, aren't they? We are living through the most severe information crisis in modern history. Not because information is scarce, because it's overwhelming, manipulated, and monetized. Algorithms optimize for engagement, not truth. Deepfakes are becoming indistinguishable from reality. And the tools to navigate this landscape are being locked behind paywalls.
 
-Two hundred and thirteen counties in America are now news deserts: communities with no local news coverage at all. Fifty million Americans have limited or no access to local news. Nearly 40 percent of the country's newspapers have closed in the past two decades: 136 in the past year alone, more than two per week. The people who covered your school board, your city council, your local police department: they're gone. And 80 percent of news deserts are in rural counties, the same places where broadband is weakest.
+Two hundred and thirteen counties in America are now news deserts: communities with no local news coverage at all. Nearly 47 million Americans have limited or no access to local news. Nearly 40 percent of the country's newspapers have closed in the past two decades: 136 in the past year alone, more than two per week. The people who covered your school board, your city council, your local police department: they're gone. And 80 percent of news deserts are in rural counties, the same places where broadband is weakest.
 
 When local news disappears, two things fill the void: national partisan media and social media algorithms. Neither one tells you what's happening on your street. Neither one is accountable to your community. And neither one is optimized for anything except keeping your attention, not informing it.
 
@@ -86,7 +86,7 @@ And access without literacy is just exposure. Foundation's [education](/foundati
 
 ## What We Need From You
 
-Those who say the market will close the digital divide are the same ones whose market has had thirty years to do it and hasn't. The Affordable Connectivity Program proved that subsidizing access works: 5 million households lost service the moment it expired. The question isn't whether public investment in information access is effective. It's whether we're willing to sustain it.
+Those who say the market will close the digital divide are the same ones whose market has had thirty years to do it and hasn't. The Affordable Connectivity Program proved that subsidizing access works: an estimated 5 million households dropped their service after it expired. The question isn't whether public investment in information access is effective. It's whether we're willing to sustain it.
 
 We have a framework. We don't have all the answers, and that's deliberate. Here are directions we think matter. Push back on them, extend them, or bring your own:
 

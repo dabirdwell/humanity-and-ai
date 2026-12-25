@@ -28,7 +28,7 @@ Foundation is built on a simple premise: there is a minimum set of conditions pe
 
 In 1990, the median home in America cost about three times the median household income. A stretch, but reachable. By 2025, that ratio hit five to one. In parts of the West Coast, it's eight or nine to one. Since 1985, median household income has risen about 255 percent. Median home prices have surged over 415 percent. The gap isn't closing. It's accelerating.
 
-And it's not just buying. The national housing wage: what you'd need to earn per hour to afford a modest two-bedroom rental without spending more than 30 percent of your income: is $33.63. The average renter earns $23.60. That's a ten-dollar gap, every hour, between what people make and what housing costs. Almost half of all U.S. workers earn less than the one-bedroom housing wage. Of the 25 most common jobs in America, 17 pay median wages below what a one-bedroom apartment requires. Those 17 occupations employ 74 million people.
+And it's not just buying. The national housing wage: what you'd need to earn per hour to afford a modest two-bedroom rental without spending more than 30 percent of your income: is $34.73. The average renter earns $24.84. That's nearly a ten-dollar gap, every hour, between what people make and what housing costs. More than half of all U.S. wage earners make less than the one-bedroom housing wage, $29.19. Of the 25 most common jobs in America, 17 pay median wages below what a one-bedroom apartment requires. Those 17 occupations employ 74 million people.
 
 Seventy-four million workers in this country can't afford a one-bedroom apartment on what they earn. That's not a housing market. That's a math problem with no solution.
 

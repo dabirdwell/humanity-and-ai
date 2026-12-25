@@ -32,7 +32,7 @@ Andrej Karpathy, one of the people who helped build modern AI, had an AI model s
 
 But the distribution is what should alarm you. Software engineers, the career path that guidance counselors across America have been steering kids toward for twenty years, scored 8 to 9. Accountants, paralegals, radiologists, claims adjusters like Dennis: all in the high-exposure range. The jobs most vulnerable to AI transformation aren't the ones we feared: factory floors, truck routes, warehouse lines. They're the desk jobs: the ones that require writing, analysis, coding, research. The ones we told an entire generation to go into debt for. The ones our current [education](/foundation/education/) system is *still* optimized to produce workers for.
 
-The World Economic Forum's 2025 Future of Jobs report estimates that 83 million jobs globally will be displaced in the next five years, while 69 million new ones are created. That's a net loss of 14 million, but the real problem isn't the net number. It's that the 83 million disappearing jobs and the 69 million emerging ones require fundamentally different skills. The people losing the jobs are not the people who can walk into the new ones. Not without massive, sustained, well-funded retraining infrastructure that does not currently exist.
+The World Economic Forum's 2025 Future of Jobs report estimates that 92 million jobs globally will be displaced by 2030, while 170 million new ones are created. On paper that's a net gain of 78 million, but the real problem isn't the net number. It's that the 92 million disappearing jobs and the 170 million emerging ones require fundamentally different skills. The people losing the jobs are not the people who can walk into the new ones. Not without massive, sustained, well-funded retraining infrastructure that does not currently exist.
 
 The McKinsey Global Institute has estimated 400 to 800 million workers globally could be displaced by automation by 2030. Even the low end of that range dwarfs any workforce disruption in human history. And the US response? We spend less than half what we did in the 1990s on job transition programs, adjusted for inflation. The scale of the problem is multiplying. The scale of the response is shrinking.
 
@@ -48,7 +48,7 @@ Dennis's 24 years of reading people, understanding context, and making judgment 
 
 ## What This Does to a Person
 
-Here's what connects Dennis staring at a brochure, the 83 million workers whose jobs are evaporating, and the guidance counselor still telling kids to learn to code.
+Here's what connects Dennis staring at a brochure, the 92 million workers whose jobs are evaporating, and the guidance counselor still telling kids to learn to code.
 
 When you lose your work (not just your job, but your sense of being competent at something the world needs) it doesn't just affect your income. It reorganizes your identity. Work in America isn't just economic. It's how people answer the question *what do you do?* And that is really the question *who are you?* When the answer disappears, the ground moves under everything.
 

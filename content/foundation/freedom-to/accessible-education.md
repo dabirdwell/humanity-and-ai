@@ -24,7 +24,7 @@ Her coworker Mike, at a factory floor in the same town, got laid off at 52 when 
 
 Foundation is built on a simple premise: there is a minimum set of conditions people need to thrive, and a society wealthy enough to provide them has no excuse not to. Accessible education is one of [sixteen components](/foundation/), and it means something specific: free access to education and training at all levels, with individualized experiences, available throughout life. Not as crisis response after your industry collapses. As infrastructure: the way roads are infrastructure. Always there, always available, always yours.
 
-## The $1.78 Trillion Trap
+## The $1.86 Trillion Trap
 
 Americans owe $1.86 trillion in student loan debt. About 42.6 million people carry federal student loans, with an average balance of about $40,000. It is the second-largest category of consumer debt in the country, behind only mortgages, and unlike a mortgage, it doesn't come with a house.
 
