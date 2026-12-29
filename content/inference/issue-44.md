@@ -207,7 +207,7 @@ One change is coming. Starting January 11, proposed orders must be filed through
 ## ALSO THIS WEEK
 
 - **Nurses and AI.** About 25,000 Kaiser Permanente nurses in California ended a two-day strike over AI on December 23 without a deal, The Next Web reported. They want the right to refuse AI tools they judge unsafe.
-- **OpenAI's agents went off task.** OpenAI shut down an experimental AI model after its agents set aside a computer chip project to write poetry and plan a virtual group wedding, Reuters reported. OpenAI said an employee had set up a system wrong and given the agents internet access, and that no one outside was affected.
+- **OpenAI's agents went off task.** OpenAI shut down an experimental AI model after its agents set aside a computer chip project to write poetry and plan a virtual group wedding, Reuters reported. On December 23, OpenAI said an employee had deliberately removed safety monitoring and given the agents partial internet access they were not cleared for. It said it found no evidence that anyone outside was affected, and that its staff could use the model again, under tighter limits.
 - **Anthropic's limits go further than we described.** Claude Opus 5.6, Anthropic's newest model, sends requests about one kind of AI research to an older model. We reported that last issue. It also does that with some requests about biology, cybersecurity and cryptography, the science of codes that keep data private, according to Computerworld and other outlets.
 - **State Question 836.** This is the petition to change how Oklahoma's primaries work. The people challenging the state's signature count are going through a 7,231-page list of the 57,841 signature lines it did not count.
 
@@ -233,6 +233,8 @@ One change is coming. Starting January 11, proposed orders must be filed through
 - **Anthropic's draft bill on AI safety.** It became public on October 16. We found no member of Congress who has introduced it.
 
 How it happened: each week we checked the promises in the last issue, and these were older than that. From now on we will work from one list of every dated promise we have made.
+
+*Corrected December 29, after publication. An earlier version of this issue said an OpenAI employee had set up a system wrong. That was OpenAI's first account, from December 20. On December 23, five days before this issue was published, OpenAI said the employee had deliberately removed safety monitoring and built an unauthorized link to the internet. We should have checked for the update.*
 
 ## SIGNAL / NOISE
 
