@@ -7,6 +7,8 @@ tags: ["policy", "governance", "tools"]
 description: "Universal Basic Income gives people money. Universal Basic Citizenship gives people infrastructure. The difference matters."
 ---
 
+*Note, December 28, 2026.* This post is from March. The plan was then called Universal Basic Citizenship, and it is now called Foundation. The list of sixteen parts in this post is not right. The correct list is [on the Foundation page](/foundation/), and one of its parts is a basic income, paid to every person. This post is about why a check is not enough by itself.
+
 The argument for Universal Basic Income is simple and humane: give people money so they can survive. In a world where automation is eliminating jobs faster than it's creating them, the logic is compelling. People need floors beneath their feet.
 
 But there's a problem with floors. Floors are flat. They hold you at the level where you stand. They prevent falling. They don't generate rising.
